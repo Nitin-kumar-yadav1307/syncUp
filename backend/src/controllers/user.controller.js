@@ -41,7 +41,7 @@ export  async function getMyFriends(req,res){
 export async function sendFriendRequest(req, res) {
   try {
     const myId = req.user._id;
-    const recipientId = req.params._id;
+    const recipientId = req.params.id;
 
     // prevent self request
     if (myId.toString() === recipientId) {
